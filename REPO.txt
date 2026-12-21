@@ -1,0 +1,2 @@
+﻿Daily Stock Analysis mobile client repository.
+API contracts are pinned via contract-version.txt.
