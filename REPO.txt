@@ -1,2 +1,1 @@
-﻿Daily Stock Analysis mobile client repository.
-API contracts are pinned via contract-version.txt.
+﻿Daily Stock Analysis iOS client. English UI only. Contract pinned in contract-version.txt.
